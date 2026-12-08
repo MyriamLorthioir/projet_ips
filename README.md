@@ -20,15 +20,19 @@ rentree_scolaire,code_region,code_region_insee,region_academique,code_academie,a
 
 > Licence : Licence Ouverte 2.0
 
-
 ## Installer
 ```
 uv venv
 uv pip install -r requirements.txt
 ```
 
-
 ## Lancer
 ```
 uv run python main.py
 ```
+
+## Résultats :
+| niveau | etablissements | ips_moyen | ips_min | ips_max |
+| :--- | :---: | :---: | :---: | :---: |
+| collèges | 173 | 110.8 | 69.1 | 154.1 |
+| lycées | 115 | 112.1 | 69.6 | 153.3 |
