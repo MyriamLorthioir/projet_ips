@@ -16,5 +16,19 @@ rentree_scolaire,code_region,region_insee,region_academique,code_academie,academ
 #### Entêtes du fichier ips-lycees-rhone.csv :
 rentree_scolaire,code_region,code_region_insee,region_academique,code_academie,academie,code_du_departement,departement,code_insee_de_la_commune,nom_de_la_commune,uai,nom_de_l_etablissement,secteur,type_de_lycee,ips_voie_gt,ips_voie_pro,ips_post_bac,ips_etab,ecart_type_voie_gt,ecart_type_voie_pro,ecart_type_etablissement,ips_national_legt,ips_national_lpo,ips_national_lp,ips_national_legt_prive,ips_national_legt_public,ips_national_lpo_prive,ips_national_lpo_public,ips_national_lp_prive,ips_national_lp_public,ips_academique_legt,ips_academique_lpo,ips_academique_lp,ips_academique_legt_prive,ips_academique_legt_public,ips_academique_lpo_prive,ips_academique_lpo_public,ips_academique_lp_prive,ips_academique_lp_public,ips_departemental_legt,ips_departemental_lpo,ips_departemental_lp,ips_departemental_legt_prive,ips_departemental_legt_public,ips_departemental_lpo_prive,ips_departemental_lpo_public,ips_departemental_lp_prive,ips_departemental_lp_public
 
-#### Source : DEPP, data.education.gouv.fr
-#### Licence : Licence Ouverte 2.0
+> Source : DEPP, data.education.gouv.fr
+
+> Licence : Licence Ouverte 2.0
+
+
+## Installer
+```
+uv venv
+uv pip install -r requirements.txt
+```
+
+
+## Lancer
+```
+uv run python main.py
+```
