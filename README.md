@@ -7,8 +7,7 @@ Utilisation de la librairie pandas, lecture des 2 fichiers csv collèges et lyc�
 ## Les données
 
 #### Fichiers de données :
-ips-colleges-rhone.csv
-ips-lycees-rhone.csv
+ips-colleges-rhone.csv ;  ips-lycees-rhone.csv
 
 #### Entêtes du fichier ips-colleges-rhone.csv :
 rentree_scolaire,code_region,region_insee,region_academique,code_academie,academie,code_du_departement,departement,code_insee_de_la_commune,nom_de_la_commune,uai,nom_de_l_etablissement,secteur,ips,ecart_type_de_l_ips,ips_national_prive,ips_national_public,ips_national,ips_academique_prive,ips_academique_public,ips_academique,ips_departemental_prive,ips_departemental_public,ips_departemental
@@ -32,7 +31,7 @@ uv run python main.py
 ```
 
 ## Résultats :
-| niveau | etablissements | ips_moyen | ips_min | ips_max |
-| :--- | :---: | :---: | :---: | :---: |
-| collèges | 173 | 110.8 | 69.1 | 154.1 |
-| lycées | 115 | 112.1 | 69.6 | 153.3 |
+| niveau | etablissements | ips_moyen | ips_median | ips_min | ips_max |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| collèges | 173 | 110.8 | 110.5 | 69.1 | 154.1 |
+| lycées | 115 | 112.1 | 114.7 | 69.6 | 153.3 |
